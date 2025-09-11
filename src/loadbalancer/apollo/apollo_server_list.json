@@ -1,0 +1,28 @@
+{
+    "instances": [
+        {
+            "instanceId": "localhost:HelloServer:9070",
+            "hostName": "localhost",
+            "ipAddr": "192.168.1.45",
+            "port": 9070,
+            "enabled": true,
+            "zone": ""
+        },
+        {
+            "instanceId": "localhost:HelloServer:9071",
+            "hostName": "localhost",
+            "ipAddr": "192.168.1.45",
+            "port": 9071,
+            "enabled": true,
+            "zone": ""
+        },
+        {
+            "instanceId": "localhost:HelloServer:9072",
+            "hostName": "localhost",
+            "ipAddr": "192.168.1.45",
+            "port": 9072,
+            "enabled": true,
+            "zone": ""
+        }
+    ]
+}

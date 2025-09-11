@@ -1,0 +1,84 @@
+{
+    "instances": [
+        {
+            "instanceId": "localhost:HelloServer:9070",
+            "hostName": "localhost",
+            "ipAddr": "127.0.0.1",
+            "port": 9070,
+            "enabled": true,
+            "zone": ""
+        },
+        {
+            "instanceId": "localhost:HelloServer:9071",
+            "hostName": "localhost",
+            "ipAddr": "127.0.0.1",
+            "port": 9071,
+            "enabled": true,
+            "zone": ""
+        },
+        {
+            "instanceId": "localhost:HelloServer:9072",
+            "hostName": "localhost",
+            "ipAddr": "127.0.0.1",
+            "port": 9072,
+            "enabled": true,
+            "zone": ""
+        },
+        {
+            "instanceId": "localhost:HelloServer:9073",
+            "hostName": "localhost",
+            "ipAddr": "127.0.0.1",
+            "port": 9073,
+            "enabled": true,
+            "zone": ""
+        },
+        {
+            "instanceId": "localhost:HelloServer:9074",
+            "hostName": "localhost",
+            "ipAddr": "127.0.0.1",
+            "port": 9074,
+            "enabled": true,
+            "zone": ""
+        },
+        {
+            "instanceId": "localhost:HelloServer:9075",
+            "hostName": "localhost",
+            "ipAddr": "127.0.0.1",
+            "port": 9075,
+            "enabled": true,
+            "zone": ""
+        },
+        {
+            "instanceId": "localhost:HelloServer:9076",
+            "hostName": "localhost",
+            "ipAddr": "127.0.0.1",
+            "port": 9076,
+            "enabled": true,
+            "zone": ""
+        },
+        {
+            "instanceId": "localhost:HelloServer:9077",
+            "hostName": "localhost",
+            "ipAddr": "127.0.0.1",
+            "port": 9077,
+            "enabled": true,
+            "zone": ""
+        },
+        {
+            "instanceId": "localhost:HelloServer:9078",
+            "hostName": "localhost",
+            "ipAddr": "127.0.0.1",
+            "port": 9078,
+            "enabled": true,
+            "zone": ""
+        },
+        {
+            "instanceId": "localhost:HelloServer:9079",
+            "hostName": "localhost",
+            "ipAddr": "127.0.0.1",
+            "port": 9079,
+            "enabled": true,
+            "zone": ""
+        }
+    ]
+}

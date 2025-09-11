@@ -1,0 +1,143 @@
+{
+    "applications": {
+        "versions__delta": "1",
+        "apps__hashcode": "UP_3_",
+        "application": [
+            {
+                "name": "MYEUREKAGROUP",
+                "instance": [
+                    {
+                        "instanceId": "mygroupins1",
+                        "hostName": "localhost",
+                        "app": "MYEUREKAGROUP",
+                        "ipAddr": "127.0.0.1",
+                        "status": "UP",
+                        "overriddenStatus": "UNKNOWN",
+                        "port": {
+                            "$": 8761,
+                            "@enabled": "true"
+                        },
+                        "securePort": {
+                            "$": 443,
+                            "@enabled": "false"
+                        },
+                        "countryId": 1,
+                        "dataCenterInfo": {
+                            "@class": "com.netflix.appinfo.InstanceInfo$DefaultDataCenterInfo",
+                            "name": "MyOwn"
+                        },
+                        "leaseInfo": {
+                            "renewalIntervalInSecs": 30,
+                            "durationInSecs": 90,
+                            "registrationTimestamp": 1746502036788,
+                            "lastRenewalTimestamp": 1746515360785,
+                            "evictionTimestamp": 0,
+                            "serviceUpTimestamp": 1746502036788
+                        },
+                        "metadata": {
+                            "management.port": "8761"
+                        },
+                        "homePageUrl": "http://localhost:8761/",
+                        "statusPageUrl": "http://localhost:8761/actuator/info",
+                        "healthCheckUrl": "http://localhost:8761/actuator/health",
+                        "vipAddress": "myeurekagroup",
+                        "secureVipAddress": "myeurekagroup",
+                        "isCoordinatingDiscoveryServer": "true",
+                        "lastUpdatedTimestamp": "1746502036788",
+                        "lastDirtyTimestamp": "1746502036504",
+                        "actionType": "ADDED"
+                    }
+                ]
+            },
+            {
+                "name": "HELLOSERVER",
+                "instance": [
+                    {
+                        "instanceId": "localhost:HelloServer:7112",
+                        "hostName": "localhost",
+                        "app": "HELLOSERVER",
+                        "ipAddr": "127.0.0.1",
+                        "status": "UP",
+                        "overriddenStatus": "UNKNOWN",
+                        "port": {
+                            "$": 7112,
+                            "@enabled": "true"
+                        },
+                        "securePort": {
+                            "$": 443,
+                            "@enabled": "false"
+                        },
+                        "countryId": 1,
+                        "dataCenterInfo": {
+                            "@class": "com.netflix.appinfo.InstanceInfo$DefaultDataCenterInfo",
+                            "name": "MyOwn"
+                        },
+                        "leaseInfo": {
+                            "renewalIntervalInSecs": 10,
+                            "durationInSecs": 90,
+                            "registrationTimestamp": 1746502114952,
+                            "lastRenewalTimestamp": 1746515369730,
+                            "evictionTimestamp": 0,
+                            "serviceUpTimestamp": 1746502114952
+                        },
+                        "metadata": {
+                            "instanceId": "HelloServer:7112",
+                            "management.port": "7112"
+                        },
+                        "homePageUrl": "http://localhost:7112/",
+                        "statusPageUrl": "http://localhost:7112/actuator/info",
+                        "healthCheckUrl": "http://localhost:7112/actuator/health",
+                        "vipAddress": "HelloServer",
+                        "secureVipAddress": "HelloServer",
+                        "isCoordinatingDiscoveryServer": "false",
+                        "lastUpdatedTimestamp": "1746502114952",
+                        "lastDirtyTimestamp": "1746502114903",
+                        "actionType": "ADDED"
+                    },
+                    {
+                        "instanceId": "localhost:HelloServer:7111",
+                        "hostName": "localhost",
+                        "app": "HELLOSERVER",
+                        "ipAddr": "127.0.0.1",
+                        "status": "UP",
+                        "overriddenStatus": "UNKNOWN",
+                        "port": {
+                            "$": 7111,
+                            "@enabled": "true"
+                        },
+                        "securePort": {
+                            "$": 443,
+                            "@enabled": "false"
+                        },
+                        "countryId": 1,
+                        "dataCenterInfo": {
+                            "@class": "com.netflix.appinfo.InstanceInfo$DefaultDataCenterInfo",
+                            "name": "MyOwn"
+                        },
+                        "leaseInfo": {
+                            "renewalIntervalInSecs": 10,
+                            "durationInSecs": 90,
+                            "registrationTimestamp": 1746502087199,
+                            "lastRenewalTimestamp": 1746515372110,
+                            "evictionTimestamp": 0,
+                            "serviceUpTimestamp": 1746502087199
+                        },
+                        "metadata": {
+                            "instanceId": "HelloServer:7111",
+                            "management.port": "7111"
+                        },
+                        "homePageUrl": "http://localhost:7111/",
+                        "statusPageUrl": "http://localhost:7111/actuator/info",
+                        "healthCheckUrl": "http://localhost:7111/actuator/health",
+                        "vipAddress": "HelloServer",
+                        "secureVipAddress": "HelloServer",
+                        "isCoordinatingDiscoveryServer": "false",
+                        "lastUpdatedTimestamp": "1746502087199",
+                        "lastDirtyTimestamp": "1746502087161",
+                        "actionType": "ADDED"
+                    }
+                ]
+            }
+        ]
+    }
+}
